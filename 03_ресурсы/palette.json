@@ -1,0 +1,23 @@
+{
+  "_source": "Google Drive папка пользователя (4 картинки). HEX сняты пипеткой со скринов.",
+  "bg": "#FFFFFF",
+  "bg_warm": "#FBF9ED",
+  "ink": "#000000",
+  "mute": "#686868",
+  "accent": "#5D1C18",
+  "good": "#4EAC5B",
+  "bad": "#E83223",
+  "extra_accents": {
+    "red": "#C32925",
+    "yellow": "#F7E14B",
+    "orange": "#E6833D",
+    "sky": "#49A2F8",
+    "blue": "#0000F2",
+    "green": "#3F8C28",
+    "violet": "#A080ED",
+    "pink": "#F3AED2",
+    "brown": "#644026"
+  },
+  "fonts": null,
+  "sfx": null
+}
