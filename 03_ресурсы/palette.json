@@ -18,6 +18,34 @@
     "pink": "#F3AED2",
     "brown": "#644026"
   },
-  "fonts": null,
-  "sfx": null
+  "fonts": {
+    "_drive": "https://drive.google.com/drive/folders/1SaVem5mTtQiLu2GU1U8BUBIuNqY83ENs",
+    "sans_bold": "SoyuzGroteskBold.otf  (Soyuz Grotesk Bold — основной жирный текст; строчные буквы своеобразные, капс не нужен)",
+    "serif_italic": "Kz_Ventura Script_.ttf  (Ventura Script — слово-акцент вместо курсива с засечками)",
+    "condensed_caps": "KZ American Captain.ttf  (узкий жирный капс — огромное слово: SERVICE / Product)",
+    "small_text": "AT_Compo.ttf  (узкий — мелкие пояснения 2–4 строки, подписи)",
+    "hand_accent": [
+      "KZ_Jikharev_.ttf",
+      "KZ Rosa Marena 2.ttf",
+      "KZ_Rapier_LET.ttf"
+    ],
+    "display_fun": [
+      "KZ_Malina.otf",
+      "KZ_Tangak.otf"
+    ],
+    "_note": "все 9 шрифтов поддерживают казахские буквы, кириллицу и латиницу"
+  },
+  "sfx": {
+    "_drive": "https://drive.google.com/drive/folders/1V9npWpbDruIu6L2J0ZEAAy3v61SEEqVd",
+    "whoosh": "вжух 2.wav  (4.0 с — сдвиги, карточки, уезд слова)",
+    "paper": "бумага 2.mp3  (0.76 с — появление карточки, пункта списка, стикера)",
+    "tick_gear": "звук шестеренки 4.mp3  (4.0 с — циферблат, ползунки, механика)",
+    "flash": "Жужжание вспышки Minolta Dynax 303.aac  (3.2 с — хук, вспышка, переход в белое)",
+    "missing": [
+      "печать/клик",
+      "поп/дзынь",
+      "низкий гул",
+      "фоновая музыка"
+    ]
+  }
 }
